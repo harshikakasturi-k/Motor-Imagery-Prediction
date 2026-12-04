@@ -117,12 +117,5 @@ python app/app.py
 - Enhance dashboard visualization.
 - Explore real-time Brain-Computer Interface applications.
 
-## 👩‍💻 Author
-
-**Pranathi**
-
-GitHub: https://github.com/yourusername
-
----
 
 ⭐ If you find this project interesting, consider giving it a star!
